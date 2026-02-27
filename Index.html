@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<script>
+  atOptions = {
+    'key' : 'ee26efc41d894434201ca66e98692f8e',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/ee26efc41d894434201ca66e98692f8e/invoke.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Holi Wishing Page</title>
+    <style>
+        body { background-color: #fff5f5; font-family: 'Arial', sans-serif; text-align: center; margin: 0; padding: 20px; }
+        .container { background: white; padding: 20px; border-radius: 15px; box-shadow: 0px 4px 15px rgba(0,0,0,0.1); max-width: 500px; margin: auto; }
+        img { width: 100%; max-width: 300px; border-radius: 10px; margin-bottom: 20px; }
+        h1 { color: #d81b60; margin: 10px 0; }
+        h2 { color: #ff9800; font-size: 1.2rem; }
+        #displayName { color: #4caf50; font-size: 1.8rem; font-weight: bold; margin: 15px 0; text-transform: capitalize; }
+        input[type="text"] { padding: 10px; width: 80%; border: 2px solid #ddd; border-radius: 5px; margin-bottom: 15px; outline: none; }
+        .btn-whatsapp { background-color: #25D366; color: white; padding: 12px 25px; text-decoration: none; border-radius: 50px; display: inline-block; font-weight: bold; cursor: pointer; border: none; font-size: 1rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://i.pinimg.com/originals/c8/bc/0f/c8bc0f7a0b292ff3bd4b383a1dd50be0.gif" alt="Holi Image">
+    
+    <div id="displayName">आपका शुभ नाम</div>
+    
+    <h1>Happy Holi</h1>
+    <h2>होली की हार्दिक शुभकामनाएं आपको</h2>
+
+    <hr>
+    <p>अपना नाम लिखकर दोस्तों को भेजें:</p>
+    <input type="text" id="nameInput" placeholder="यहाँ अपना नाम लिखें..." oninput="updateName()">
+    <br>
+    <button class="btn-whatsapp" onclick="shareOnWhatsApp()">WhatsApp पर भेजें</button>
+</div>
+
+<audio id="holiAudio" loop preload="auto">
+    <source src="content://media/external/downloads/6064" type="audio/mpeg">
+</audio>
+
+<script>
+    // 1. Page load hote hi URL se naam check karega
+    window.onload = function() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const senderName = urlParams.get('n'); // 'n' parameter se naam lega
+        
+        if (senderName) {
+            document.getElementById("displayName").innerText = decodeURIComponent(senderName);
+        }
+    };
+
+    // 2. Typing ke waqt screen par naam dikhane ke liye
+    function updateName() {
+        let name = document.getElementById("nameInput").value;
+        if(name.trim() !== "") {
+            document.getElementById("displayName").innerText = name;
+        }
+    }
+
+    // 3. WhatsApp Share Function (Naam ko link mein add karega)
+    function shareOnWhatsApp() {
+        let name = document.getElementById("nameInput").value;
+        if(name.trim() === "") {
+            alert("कृपया पहले अपना नाम लिखें!");
+            return;
+        }
+
+        // Current URL se sirf base link lega (purane parameters hata kar)
+        let baseurl = window.location.protocol + "//" + window.location.host + window.location.pathname;
+        let finalLink = baseurl + "?n=" + encodeURIComponent(name);
+        
+        let messageText = "*" + name + "* ने आपके लिए एक खास संदेश भेजा है! 🎨🌈 \n\n" +
+                          "देखने के लिए नीचे नीली लिंक पर क्लिक करें: \n" + finalLink;
+
+        let whatsappUrl = "https://api.whatsapp.com/send?text=" + encodeURIComponent(messageText);
+        window.open(whatsappUrl, '_blank');
+    }
+
+    // Music click handler
+    window.addEventListener('click', function() {
+        document.getElementById('holiAudio').play();
+    }, { once: true });
+ 
+</script>
+<script> atOptions = { 'key' : 'ee26efc41d894434201ca66e98692f8e', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} }; </script> <script src="https://www.highperformanceformat.com/ee26efc41d894434201ca66e98692f8e/invoke.js"></script>
+
+<script> atOptions = { 'key' : 'ee26efc41d894434201ca66e98692f8e', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} }; </script> <script src="https://www.highperformanceformat.com/ee26efc41d894434201ca66e98692f8e/invoke.js"></script>
+
+<script> atOptions = { 'key' : 'ee26efc41d894434201ca66e98692f8e', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} }; </script> <script src="https://www.highperformanceformat.com/ee26efc41d894434201ca66e98692f8e/invoke.js"></script>
+
+<script> atOptions = { 'key' : 'ee26efc41d894434201ca66e98692f8e', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} }; </script> <script src="https://www.highperformanceformat.com/ee26efc41d894434201ca66e98692f8e/invoke.js"></script>
+
+</body>
+</html>
